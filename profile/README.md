@@ -1,33 +1,34 @@
-# きがけっと KIGAKETTO
+# KIGAKETTO
 
-**気が利く道具を、ポケットに。**
+[English](README.md) | [日本語](README.ja.md)
 
-「きがけっと」は、「気が利く」＋「ポケット」の造語ブランドです。
-大規模サービスではなく、困った瞬間にさっと取り出して1画面で終わる、
-小さくて特徴的な道具を用途別にまとめたプロジェクト群です。
+**Thoughtful tools, in your pocket.**
 
-全プロジェクトともアカウント不要・オフライン前提・MITライセンスです。
+"Kigaketto" is a coined brand from "ki ga kiku" (thoughtful / attentive) + "pocket".
+Rather than a large-scale service, it is a family of projects that group small, distinctive tools by purpose — tools you can pull out in the moment you need them and finish with in one screen.
 
-## プロジェクト一覧
+All projects require no account, assume offline use, and are MIT licensed.
 
-| プロジェクト | 対象 | 道具数 | 形式 |
+## Projects
+
+| Project | Target | Tools | Format |
 | --- | --- | --- | --- |
-| [きがけっと みはり](https://github.com/kigaketto/mihari) | Windows常駐ガード集 | 10 | Python / tkinter |
-| [きがけっと ととのえ](https://github.com/kigaketto/totonoe) | ファイル道具箱 | 8 | Python CLI |
-| [きがけっと つどい](https://github.com/kigaketto/tsudoi) | Discord・配信・創作道具箱 | 10 | オフラインHTML |
-| [きがけっと ひび](https://github.com/kigaketto/hibi) | Android生活道具箱 | 10 | Androidアプリ（APK） |
-| [きがけっと うらかた](https://github.com/kigaketto/urakata) | 開発・運用道具箱 | 10 | Python CLI |
+| [Kigaketto Mihari](https://github.com/kigaketto/mihari) | Windows resident guard collection | 10 | Python / tkinter |
+| [Kigaketto Totonoe](https://github.com/kigaketto/totonoe) | File toolbox | 8 | Python CLI |
+| [Kigaketto Tsudoi](https://github.com/kigaketto/tsudoi) | Discord / streaming / creative toolbox | 10 | Offline HTML |
+| [Kigaketto Hibi](https://github.com/kigaketto/hibi) | Android daily-life toolbox | 10 | Android app (APK) |
+| [Kigaketto Urakata](https://github.com/kigaketto/urakata) | Development / operations toolbox | 10 | Python CLI |
 
-合計48道具です。各プロジェクトの最新版は、それぞれの
-[Releases](https://github.com/orgs/kigaketto/repositories) からどうぞ。
+48 tools in total. For the latest version of each project, see its
+[Releases](https://github.com/orgs/kigaketto/repositories).
 
-## 設計の約束
+## Design promises
 
-- **事故の直前に効く** — 普段は目立たず、困る瞬間にだけ前に出る
-- **値を残さない** — 秘密情報らしきものはマスクし、ログにも保存しない
-- **戻せる** — 設定を変える前に元の状態を保存し、解除で確実に戻す
-- **オフライン前提** — アカウントも外部通信も、原則として要らない
+- **Works just before an accident** — Unobtrusive normally, stepping forward only in the moment of need
+- **Leaves no values behind** — Secret-like values are masked and never saved to logs
+- **Reversible** — The original state is saved before changing settings, and reliably restored on revert
+- **Offline by default** — In principle, no account and no external communication are needed
 
-## ライセンス
+## License
 
-MIT License（各プロジェクトのLICENSEを参照）
+MIT License (see each project's LICENSE)
