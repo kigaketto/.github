@@ -1,0 +1,8 @@
+# 📌 OS・エディタ生成物
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.swp
+*~
+.idea/
+.vscode/
