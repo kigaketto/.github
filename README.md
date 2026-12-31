@@ -1,9 +1,9 @@
 # kigaketto/.github
 
-[English](README.md) | [日本語](README.ja.md)
+[日本語](README.md) | [English](README.en.md)
 
-The organization profile repository for KIGAKETTO.
-The introduction shown on the organization top page is in [`profile/README.md`](profile/README.md) (Japanese: [`profile/README.ja.md`](profile/README.ja.md)).
+きがけっと KIGAKETTO の組織プロフィール用リポジトリです。
+組織トップに表示される紹介文は [`profile/README.md`](profile/README.md)（英語版: [`profile/README.en.md`](profile/README.en.md)）にあります。
 
-- Contributing guide: [CONTRIBUTING.md](CONTRIBUTING.md)
-- Security policy: [SECURITY.md](SECURITY.md)
+- 貢献ガイド: [CONTRIBUTING.ja.md](CONTRIBUTING.ja.md)
+- セキュリティポリシー: [SECURITY.ja.md](SECURITY.ja.md)
